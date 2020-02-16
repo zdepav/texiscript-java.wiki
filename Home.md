@@ -2,5 +2,5 @@ TexiScript is a tool that can generate textures using a simple scripting languag
 
 ### Table of contents
 
-- [Language syntax](Language-syntax.md)
-- [Filter library](Filter-library.md)
+- [Language syntax](Language-syntax)
+- [Filter library](Filter-library)
